@@ -6,7 +6,7 @@ CLI-based Digital Signature &amp; Document Verification System using RSA Algorit
 
 1. **Briellyan Sekartaji** (L0125006)  
    Security & Hash Engine Engineer
-2. **Asa Ananda Putri** (L0125075)  
+2. **Asa Ananda Putri** (L0125074)  
    Anti-Tampering Developer & QA
 3. **Brilian Nabiel Arafah** (L0125119)  
    Lead Cryptographer & RSA Engine
