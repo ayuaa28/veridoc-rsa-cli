@@ -7,11 +7,13 @@ def change_text(document: str, old_text: str, new_text: str) -> str:
     if old_text not in document:
         raise ValueError(f"Teks '{old_text}' tidak ditemukan.")
 
+    # Mengganti teks yang dipilih pada dokumen.
     return document.replace(old_text, new_text, 1)
 
 
 def add_text(document: str, extra_text: str) -> str:
     """Menambahkan teks pada dokumen."""
+    # Menambahkan teks baru di bagian akhir dokumen.
     return document + extra_text
 
 
@@ -20,6 +22,7 @@ def delete_text(document: str, target_text: str) -> str:
     if target_text not in document:
         raise ValueError(f"Teks '{target_text}' tidak ditemukan.")
 
+    # Menghapus teks yang dipilih dari dokumen.
     return document.replace(target_text, "", 1)
 
 
@@ -31,6 +34,8 @@ def generate_tampered_documents(
     target_text: str
 ) -> list[dict]:
     """Menghasilkan variasi dokumen untuk pengujian."""
+
+    # Menyiapkan beberapa kondisi dokumen untuk diuji.
     return [
         {
             "nama": "Dokumen asli",
@@ -72,6 +77,7 @@ def run_tamper_test(
 
     results = []
 
+    # Mengecek setiap dokumen menggunakan tanda tangan digital dari dokumen asli.
     for test in test_documents:
         is_valid = verify_message(
             test["isi"],
