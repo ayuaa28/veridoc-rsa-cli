@@ -2,16 +2,16 @@
 
 CLI-based Digital Signature &amp; Document Verification System using RSA Algorithm &amp; Modular Arithmetic for Matdis II Project.
 
+
 ## Anggota Kelompok 9
 
-1. **Briellyan Sekartaji** (L0125006)  
-   Security & Hash Engine Engineer
-2. **Asa Ananda Putri** (L0125074)  
-   Anti-Tampering Developer & QA
-3. **Brilian Nabiel Arafah** (L0125119)  
-   Lead Cryptographer & RSA Engine
-4. **Ayu Atikah Azhar** (L0125127)  
-   System Integrator & Lead QA
+| No. | Nama | NIM | Peran |
+|:---:|---|:---:|---|
+| 1 | Briellyan Sekartaji | L0125006 | Security & Hash Engine Engineer |
+| 2 | Asa Ananda Putri | L0125074 | Anti-Tampering Developer & QA |
+| 3 | Brilian Nabiel Arafah | L0125119 | Lead Cryptographer & RSA Engine |
+| 4 | Ayu Atikah Azhar | L0125127 | System Integrator & Lead QA |
+
 
 ## Cara Menjalankan
 
